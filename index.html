@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hop Build Guide · Ep 1</title>
+<meta name="description" content="Build the 4 things my customers asked for, with Claude. Editable captions, a sound effects timeline, sticker control and Hop inside Claude. No coding.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;0,900;1,800&family=Caveat:wght@700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0d0c0b;--card:#171513;--line:#2a2724;--ink:#f3eee8;--mute:#a59d94;--hop:#E3000F;--pink:#ff5fa8;--mono:ui-monospace,Menlo,monospace}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.55 Montserrat,system-ui,sans-serif;padding:20px max(16px,env(safe-area-inset-left)) 60px}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(120% 70% at 50% 0%,#2a1516 0%,transparent 60%),linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:auto,54px 54px,54px 54px}
+main{max-width:660px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+.tag{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:7px 12px;align-self:flex-start}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--hop)}
+h1{font:900 clamp(40px,11vw,64px)/.98 Montserrat;letter-spacing:-.03em;text-transform:uppercase}
+h1 em{font:700 clamp(40px,11vw,62px)/1 Caveat;text-transform:none;color:var(--pink);letter-spacing:0;display:block;text-shadow:0 3px 0 #000,0 0 26px #ff5fa866}
+.lead{color:var(--mute);max-width:34em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;gap:14px}
+.num{display:flex;align-items:center;gap:12px}
+.num i{font:900 22px/1 Montserrat;font-style:normal;width:44px;height:44px;border-radius:12px;background:var(--hop);color:#fff;display:grid;place-items:center;flex:none}
+h2{font:900 24px/1.1 Montserrat;letter-spacing:-.02em}
+h2 small{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+h3{font:800 17px/1.25 Montserrat}
+ul,ol{padding-left:22px;display:flex;flex-direction:column;gap:7px}
+.prompt{position:relative;background:#0a0908;border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;font:500 14.5px/1.55 var(--mono);white-space:pre-wrap;color:#e9e2da}
+.prompt b{display:block;font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:10px;padding-right:76px;line-height:1.4}
+.copy{position:absolute;right:10px;top:10px;font:700 12px/1 Montserrat;background:var(--ink);color:#000;border:0;border-radius:99px;padding:8px 12px;cursor:pointer}
+.note{border-left:3px solid var(--hop);padding:4px 0 4px 12px;color:#d8d1c9}
+.need{display:flex;flex-wrap:wrap;gap:8px}
+.need span{font:700 14px/1 Montserrat;background:#221f1c;border:1px solid var(--line);border-radius:99px;padding:9px 13px}
+.cta{background:linear-gradient(160deg,#2a1214,#171513);border-color:#5a1b1f;text-align:center;align-items:center}
+.btn{display:inline-block;font:900 17px/1 Montserrat;background:var(--hop);color:#fff;text-decoration:none;border-radius:99px;padding:16px 24px}
+.sig{font:700 34px/1 Caveat;color:var(--pink)}
+footer{color:var(--mute);font-size:13px;text-align:center}
+</style></head>
+<body><main>
+<span class="tag">Hop launch countdown · Episode 1</span>
+<h1>Build the 4 things <em>people asked me for</em></h1>
+<p class="lead">57 people bought my AI Studio plugin. I got on calls with them and wrote down every ask. These four came up the most. Here's how to set up a simple version of each yourself, today, with Claude. No coding.</p>
+<p class="note">It drafts, you approve. Claude does the heavy lifting. You stay in charge of every word, sound and sticker.</p>
+<div class="need"><span>Claude Pro plan</span><span>Claude desktop app</span><span>One talking-head clip</span><span>20 minutes</span></div>
+
+<section class="card">
+<div class="num"><i>1</i><h2>Captions you can fix one word at a time<small>headlines + spoken captions</small></h2></div>
+<p>Big headline captions above your head, smaller spoken captions under your chin, and the power to fix one wrong word without the whole caption jumping around.</p>
+<h3>The quick way (free, on your phone)</h3>
+<ul><li>Open your clip in Instagram Edits or CapCut and turn on auto captions</li><li>Tap the one wrong word and retype it. Only that word changes</li><li>Add one big headline yourself, for the phrase you want people to remember</li></ul>
+<h3>The Claude way (more control)</h3>
+<div class="prompt"><b>Paste into Claude with your transcript</b><button class="copy">Copy</button>Here's the transcript of my reel. Pick the ONE phrase that carries the point and turn it into a headline: 2-4 words, big and blocky, meant to sit above my head. Then split the rest into spoken captions of 2-3 words each, in the order I say them. Mark the 1 important word in every few captions so I can highlight it. Give me both lists so I can paste them into my editor.</div>
+<ul><li>Never put a caption on your face. Headline above the head, spoken captions under the chin</li><li>2-3 words at a time, always in the same spot</li><li>Highlight one word every few seconds, the word that carries the point</li></ul>
+</section>
+
+<section class="card">
+<div class="num"><i>2</i><h2>Your own sound effects timeline<small>one lane per sound</small></h2></div>
+<p>Every sound effect on its own lane, so you can hear it, move it, or delete the one you hate.</p>
+<ol><li>In your editor, put every sound effect on its own audio track (one track = one lane)</li><li>Name each track: pop, click, ding, page flip</li><li>Mute a lane to test it. Delete the one you don't like</li></ol>
+<div class="prompt"><b>Let Claude plan your sounds</b><button class="copy">Copy</button>Here's my reel, beat by beat: [paste what happens on screen and when]. For every visual change, suggest ONE short sound: pop, click, tink, ding or page flip. Use a ding only for the biggest moment. No whooshes. Give me a list with the second each sound should land on.</div>
+<ul><li>Keep sounds quiet, well under your voice. They should add to it, never drown it</li><li>Mix it up: clicks for cursors, pops for things appearing, one ding for the big moment</li><li>Free, safe-to-use sounds: search "CC0" on Freesound or Pixabay</li></ul>
+</section>
+
+<section class="card">
+<div class="num"><i>3</i><h2>Sticker + animation control<small>where, when, how long</small></h2></div>
+<p>Pick the combination of stickers, where each one appears, and exactly how long it stays.</p>
+<ol><li>Pick 3 stickers that match your brand. Keep the same set every video, it becomes your look</li><li>For each sticker decide where (never on your face), when it starts and when it leaves</li><li>Pick one animation each: pop, bounce, float or wiggle</li><li>Give every sticker a tiny bit of movement so it never looks frozen</li></ol>
+<div class="prompt"><b>Ask Claude to place them for you</b><button class="copy">Copy</button>These are my stickers: [list]. Here's my script with timings: [paste]. Tell me which sticker goes on which line, where on screen (top-left, beside my head, by my hand), the start and end second, and one animation for each. Keep them off my face and never more than 3 on screen at once.</div>
+</section>
+
+<section class="card">
+<div class="num"><i>4</i><h2>Hop inside Claude<small>my favourite</small></h2></div>
+<p>Instead of opening an editor, you just ask Claude: <i>"Edit today's reel in my style."</i> Hop drafts it, you approve.</p>
+<p class="note">Where it's at: this is on the Hop build list. When the beta opens, waitlist members get their connector link first.</p>
+<h3>How connectors work, so you're ready</h3>
+<ol><li>In Claude, go to Settings → Connectors → Add custom connector</li><li>Name it Hop</li><li>Paste your Hop connector link (you'll get it from the Hop beta)</li><li>Then type: "Edit today's reel in my style."</li></ol>
+</section>
+
+<section class="card cta">
+<h2>Want Hop to do all of this for you?</h2>
+<p class="lead">Hop is the AI video editor I'm building, so you've got no excuse to not post videos. The waitlist gets in first.</p>
+<a class="btn" href="https://hopstudio.app/waitlist">Join the Hop waitlist 🐇</a>
+<p>See you tomorrow for episode 2 🚀</p>
+<p class="sig">Love, Vibha</p>
+</section>
+<footer>@vibha.in.progress · Hop launch countdown</footer>
+</main>
+<script>document.querySelectorAll('.copy').forEach(b=>b.onclick=()=>{const t=b.parentElement.cloneNode(true);t.querySelectorAll('b,button').forEach(n=>n.remove());navigator.clipboard.writeText(t.textContent.trim());b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1500)});</script>
+</body></html>
