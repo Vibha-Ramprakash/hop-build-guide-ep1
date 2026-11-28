@@ -30,6 +30,16 @@ ul,ol{padding-left:22px;display:flex;flex-direction:column;gap:7px}
 .cta{background:linear-gradient(160deg,#2a1214,#171513);border-color:#5a1b1f;text-align:center;align-items:center}
 .btn{display:inline-block;font:900 17px/1 Montserrat;background:var(--hop);color:#fff;text-decoration:none;border-radius:99px;padding:16px 24px}
 .sig{font:700 34px/1 Caveat;color:var(--pink)}
+.jump{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font:800 16px/1 Montserrat;color:#fff;text-decoration:none;background:linear-gradient(135deg,var(--hop),var(--pink));border-radius:99px;padding:14px 20px;box-shadow:0 10px 30px #e3000f44}
+.fx{display:grid;gap:14px}
+.fxc{background:#0f0e0d;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.fxc .h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.fxc h3{font:900 19px/1.15 Montserrat}
+.fxc .t{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--pink);white-space:nowrap}
+.fxc p{color:#d8d1c9;font-size:15px}
+.cmd{position:relative;background:#0a0908;border:1px solid var(--line);border-radius:10px;padding:12px 76px 12px 12px;font:600 14px/1.4 var(--mono);color:#ffd6e8;word-break:break-word}
+.cmd .copy{top:8px}
+.free{font:800 11px/1 Montserrat;letter-spacing:.08em;text-transform:uppercase;background:#1f3a2a;color:#7dffb0;border-radius:99px;padding:5px 9px;align-self:flex-start}
 footer{color:var(--mute);font-size:13px;text-align:center}
 </style></head>
 <body><main>
@@ -38,6 +48,7 @@ footer{color:var(--mute);font-size:13px;text-align:center}
 <p class="lead">57 people bought my AI Studio plugin. I got on calls with them and wrote down every ask. These four came up the most. Here's how to set up a simple version of each yourself, today, with Claude. No coding.</p>
 <p class="note">It drafts, you approve. Claude does the heavy lifting. You stay in charge of every word, sound and sticker.</p>
 <div class="need"><span>Claude Pro plan</span><span>Claude desktop app</span><span>One talking-head clip</span><span>20 minutes</span></div>
+<a class="jump" href="#effects">✨ Jump to the effects from this reel</a>
 
 <section class="card">
 <div class="num"><i>1</i><h2>Captions you can fix one word at a time<small>headlines + spoken captions</small></h2></div>
@@ -70,6 +81,30 @@ footer{color:var(--mute);font-size:13px;text-align:center}
 <p class="note">Where it's at: this is on the Hop build list. When the beta opens, waitlist members get their connector link first.</p>
 <h3>How connectors work, so you're ready</h3>
 <ol><li>In Claude, go to Settings → Connectors → Add custom connector</li><li>Name it Hop</li><li>Paste your Hop connector link (you'll get it from the Hop beta)</li><li>Then type: "Edit today's reel in my style."</li></ol>
+</section>
+
+<section class="card" id="effects">
+<div class="num"><i>✨</i><h2>The effects from this reel<small>8 free · 3 you can make</small></h2></div>
+<p>These 8 are in my free effects pack for Claude. Install it once, drop your video into Claude Code and type the line under each one.</p>
+<div class="prompt"><b>Install once (paste in Terminal)</b><button class="copy">Copy</button>git clone https://github.com/Vibha-Ramprakash/claude-video-effects ~/.claude/skills/effects</div>
+<p class="note">Not sure how? Open Claude Code and paste: "Install the skill from github.com/Vibha-Ramprakash/claude-video-effects into ~/.claude/skills/effects". Claude does it for you. These are starter versions, with no sounds or captions added.</p>
+<div class="fx">
+<div class="fxc"><div class="h"><h3>Frosted glass widgets around my head</h3><span class="t">in reel · 0:00</span></div><p>The Stripe card, the plugin and my notes floating around me in the first 2 seconds.</p><span class="free">free · glass-widgets</span><div class="cmd"><button class="copy">Copy</button>/effects glass-widgets for the first 3 seconds</div></div>
+<div class="fxc"><div class="h"><h3>The glass graph that counts up</h3><span class="t">in reel · 0:00</span></div><p>The line that climbs to 57. Use your own real number.</p><span class="free">free · liquid-glass-graph</span><div class="cmd"><button class="copy">Copy</button>/effects liquid-glass-graph from 0 to 2 seconds, counting up to [your number]</div></div>
+<div class="fxc"><div class="h"><h3>A word written live behind me</h3><span class="t">in reel · 0:04</span></div><p>My notebook pen writes each feature. This is the free version: a crayon writes your word behind your head.</p><span class="free">free · crayon-write</span><div class="cmd"><button class="copy">Copy</button>/effects crayon-write when I say &quot;[your word]&quot;</div></div>
+<div class="fxc"><div class="h"><h3>A giant word behind my head</h3><span class="t">in reel · 0:09</span></div><p>The &quot;world's easiest&quot; headline that sits behind me.</p><span class="free">free · backdrop-word</span><div class="cmd"><button class="copy">Copy</button>/effects backdrop-word with the word EASIEST when I say &quot;easiest&quot;</div></div>
+<div class="fxc"><div class="h"><h3>My reels covering the wall</h3><span class="t">in reel · 0:11</span></div><p>The &quot;no excuse to not post&quot; wall. Give Claude a folder of your reel screenshots.</p><span class="free">free · profile-wall</span><div class="cmd"><button class="copy">Copy</button>/effects profile-wall from 11 to 14 seconds, using the screenshots in my reels folder</div></div>
+<div class="fxc"><div class="h"><h3>Lights down, I stay lit</h3><span class="t">in reel · 0:55</span></div><p>The &quot;pages of everything people loved&quot; moment. Try glitter-spotlight for golden sparkles.</p><span class="free">free · spotlight</span><div class="cmd"><button class="copy">Copy</button>/effects spotlight when I say &quot;loved&quot;</div></div>
+<div class="fxc"><div class="h"><h3>The comment that types itself</h3><span class="t">in reel · 0:57</span></div><p>My comment HOP call to action at the end.</p><span class="free">free · comment-box</span><div class="cmd"><button class="copy">Copy</button>/effects comment-box at the end, typing HOP</div></div>
+<div class="fxc"><div class="h"><h3>Follow flips to Following</h3><span class="t">in reel · 0:59</span></div><p>The follow button over my profile in the last second.</p><span class="free">free · tap</span><div class="cmd"><button class="copy">Copy</button>/effects tap at the very end</div></div>
+</div>
+<h3>3 more you can make with a prompt</h3>
+<div class="fx">
+<div class="fxc"><div class="h"><h3>Screenshot collage around you</h3><span class="t">make your own</span></div><p>Square-cornered screenshots of DMs, emails and posts pop in around me, never on my face.</p><div class="prompt"><b>Paste into Claude with your video</b><button class="copy">Copy</button>Make an effect for my video: from [start] to [end] seconds, pop in 6 screenshots from my folder around me like a collage. Square corners, a soft shadow, a tiny float. Keep every one off my face: 2 on each side and 2 below.</div></div>
+<div class="fxc"><div class="h"><h3>Paper rocket launch</h3><span class="t">make your own</span></div><p>The launch countdown intro: a paper world, a rocket with a mini me inside, and it takes off.</p><div class="prompt"><b>Paste into Claude with your video</b><button class="copy">Copy</button>Make an effect for my video: when I say &quot;launch&quot;, a paper-craft scene (clouds, hills) fills the screen with me in a small window, a paper rocket with my sticker inside lifts off, and my window grows to the centre as it flies.</div></div>
+<div class="fxc"><div class="h"><h3>Head pops over a card</h3><span class="t">make your own</span></div><p>An app card sits low on the screen and my head pops out over the top of it.</p><div class="prompt"><b>Paste into Claude with your video</b><button class="copy">Copy</button>Make an effect for my video: from [start] to [end] seconds, put me in a rounded card in the bottom third of the screen, with my head popping out above the card's top edge, and show [my app screenshot] in the space above me.</div></div>
+</div>
+<a class="btn" href="https://github.com/Vibha-Ramprakash/claude-video-effects" style="align-self:center">See all 51 free effects</a>
 </section>
 
 <section class="card cta">
